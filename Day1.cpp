@@ -2,34 +2,27 @@
 using namespace std;
 
 int main() {
-    int marks ;
-
-    cout << "Enter the Marks:" ;
-    cin >> marks;
-
-    if (marks <=25){
-        cout << "F" ;
-
-    }
-
-    else if ( marks  >= 26 && marks <= 50){
-        cout << "D" ;
-
-    }
-
-    else if (marks >= 51 && marks <=75){
-        cout << "C" ;
-    }
+    int age ;
     
+    cout << "Enter Your Age:" ;
+    cin >> age ;
 
-   else if (marks >= 76 && marks <= 85){
-        cout << "B";
+    if (age < 18 ) {
 
+        cout << "Not eligiable " << endl ;
+     }
+
+ else if (age <= 57){
+    cout << "You are eligibale for the job" ;
+
+    if (age >= 55) {
+        cout << ",but retierment is soon" ;
     }
-    
-    else if (marks >= 86 && marks <= 100){
-        cout <<"A";
-    }
+
+}
+       else {
+        cout << "retirement time ";
+       }
 
     return 0 ;
     }
