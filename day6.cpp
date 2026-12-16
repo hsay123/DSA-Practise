@@ -1,12 +1,16 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-void yash() {
-    cout <<"yashhb" << endl;
+void print(string name) {
+    cout << "kar re zatya " << name ;
 }
 
 int main(){
-    yash();
 
+    string name;
+    cin >> name;
+    print(name);
     return 0;
 }
+
+
